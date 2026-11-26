@@ -1,0 +1,5 @@
+  html[has-custom-background] {
+        background-image: image-set(
+            url(chrome://theme/IDR_THEME_NTP_BACKGROUND?) 1x,
+            url(chrome://theme/IDR_THEME_NTP_BACKGROUND@2x?) 2x);
+    }
